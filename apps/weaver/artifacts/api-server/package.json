@@ -21,7 +21,7 @@
     "@workspace/integrations-openai-ai-server": "workspace:*",
     "archiver": "^7.0.1",
     "jszip": "^3.10.1",
-    "tar": "^8.1.6",
+    "tar": "^8.2.2",
     "kiwi-schema": "^0.5.0",
     "zod": "catalog:"
   },
